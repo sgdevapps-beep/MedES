@@ -1,0 +1,17 @@
+# Solo si usas la línea de comandos (npx wrangler deploy). Con el panel web de Cloudflare no hace falta.
+name = "medes-ai"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+MODEL = "claude-haiku-5-5"
+MAX_TOKENS = "2000"
+DAILY_LIMIT = "60"
+ALLOWED_ORIGINS = "https://TU-USUARIO.github.io"
+
+# Crea el KV con: npx wrangler kv namespace create RATE  y pega aquí el id
+# [[kv_namespaces]]
+# binding = "RATE"
+# id = "PEGA_AQUI_EL_ID"
+
+# La clave NO va aquí: npx wrangler secret put ANTHROPIC_API_KEY
